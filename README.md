@@ -9,6 +9,19 @@ Quartz v4 features a from-the-ground rewrite focusing on end-user extensibility 
 
 [Join the Discord Community](https://discord.gg/cRFFHYye7t)
 
+## Checks
+
+GitHub Actions runs one short check (2 minutes at most) on pushes and pull requests to `main`. To run the same thing locally, with Node 22:
+
+```bash
+npm ci
+npm run check       # types and formatting (fix formatting with: npm run format)
+npm test
+npx quartz build    # writes the site to public/
+```
+
+Nothing is deployed automatically. Preview with `npx quartz build --serve`; to publish, follow [docs/hosting.md](docs/hosting.md).
+
 ## Sponsors
 
 <p align="center">
